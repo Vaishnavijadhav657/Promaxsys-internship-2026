@@ -1,1 +1,1 @@
-# Promaxsys-internship-2026
+My name is Vaishnavi Jadhva.Now I'm pursuing diploma at TKIETP Warananagar in CSE 3rd year.I am good in C,C++ and Python.I am currently doing an Internship at PROMAXSYS to become industry-ready and improve my skills.My goal is to first get a secure job in the software development sector.After building a successful career, I want to serve the nation and Contribute to it's development.
